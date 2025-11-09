@@ -1,0 +1,38 @@
+# Foundry
+cache/
+out/
+forge-cache/
+forge-out/
+. forge-std/
+broadcast/
+
+# Dependencies
+lib/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Gas reports
+gas-reports/*.txt
+!gas-reports/latest.txt
+
+# Coverage
+coverage/
+coverage.json
+
+# Temporary files
+*.log
+tmp/
+
